@@ -1,0 +1,5 @@
+# JoyCode 配置
+.joycode/
+
+# macOS 系统文件
+.DS_Store

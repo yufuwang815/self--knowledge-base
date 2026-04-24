@@ -31,6 +31,7 @@
 
 ### [05-AI 知识](05-AI知识/)
 - [Agent 智能体](05-AI知识/Agent智能体.md) — 自主决策的 AI 程序
+- [Token 详解](05-AI知识/Token详解.md) — 大模型的最小计算单元与计费逻辑
 - [Skill 与 Harness](05-AI知识/Skill与Harness.md) — 技能模块与编排框架
 - [Harness 详解](05-AI知识/Harness详解.md) — 2026热点：驾驭 AI 智能体的系统工程
 - [MCP 协议](05-AI知识/MCP协议.md) — AI 连接外部工具的标准
